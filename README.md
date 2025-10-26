@@ -54,18 +54,6 @@ python -c "import nltk; nltk.download('wordnet'); nltk.download('omw-1.4')"
 - **Size**: 50,000 movie reviews
 - **Task**: Binary sentiment classification
 
-If you use this code in your research, please cite:
-```bibtex
-@inproceedings{yourname2025concept,
-  title={Concept-based explanations for neural language classifiers},
-  author={Your Name and Co-authors},
-  booktitle={Proceedings of the 7th International Conference on AI in Computational Linguistics (ACLing 2025)},
-  year={2025},
-  publisher={Elsevier},
-  doi={10.1016/xxxxx}
-}
-```
-
 ## Ethical Considerations
 
 **Content Warning**: This research involves suicide ideation detection. The codebase and datasets contain references to mental health crises and self-harm.
