@@ -1,6 +1,6 @@
 # Concept-Based Explanations for Neural Language Classifiers
 
-Official implementation of "Concept-based explanations for neural language classifiers" presented at ACLing 2025: 7th International Conference on AI in Computational Linguistics.
+Official implementation of "Concept-based explanations for neural language classifiers" submitted to ACLing 2025: 7th International Conference on AI in Computational Linguistics.
 
 ## Overview
 
