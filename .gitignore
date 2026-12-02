@@ -1,0 +1,9 @@
+# dados, modelo e saídas geradas (grandes demais para o git)
+suicide/
+archive/
+models/
+outputs/
+logs/
+__pycache__/
+.ipynb_checkpoints/
+outputs_epoch1/
